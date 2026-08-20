@@ -70,3 +70,4 @@ Testing/
 
 # config
 config.h
+**/config.h
