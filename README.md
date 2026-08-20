@@ -17,7 +17,7 @@ designed for mini environmental control and monitoring.
 - Wi-Fi / MQTT
 
 ## Features
-# For aquarium
+### For aquarium
 - Water temperature monitoring
 - Water level mornitoring
 - Aquarium status display
@@ -25,7 +25,7 @@ designed for mini environmental control and monitoring.
 - Emergency pump stop
 - MQTT communication
 - Sensor data monitoring
-# For plant growing
+### For plant growing
 - Remote Room Light
 - Automatic grow light control
 - Automatic watering system
@@ -35,7 +35,7 @@ designed for mini environmental control and monitoring.
 - Sensor data monitoring
 
 ## System Architecture
-Zephyr_Diagram.drawio
+https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Zephyr_Diagram.drawio&dark=auto#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FLeeroy-zp%2FZephyr-V.0%2Fmain%2FZephyr_Diagram.drawio
 
 ## Technologies
 - C/C++
